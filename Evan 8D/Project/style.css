@@ -1,0 +1,19 @@
+body{
+    background-color: burlywood;
+}
+
+h1{
+    text-align: center;
+    font-size: 75px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: bisque;
+}
+
+.intro{
+    background-color: azure;
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
